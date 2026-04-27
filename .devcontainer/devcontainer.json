@@ -11,7 +11,7 @@
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	"features": {
-		"ghcr.io/coder/devcontainer-features/code-server:1": {
+		"ghcr.io/coder/devcontainer-features/code-server:2": {
 			"auth": "none",
 			"port": 13337
 		},
